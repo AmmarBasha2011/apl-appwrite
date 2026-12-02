@@ -1,0 +1,20 @@
+{
+  "name": "appwrite",
+  "package": "appwrite",
+  "version": "1.0.0",
+  "title": "مكتبة appwrite — أبرايت للغة APL",
+  "description": "أبرايت. كلمات عربية للغة APL تلف حزمة appwrite.",
+  "entry": "appwrite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "appwrite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "appwrite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-appwrite"
+}
